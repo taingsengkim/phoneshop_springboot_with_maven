@@ -14,6 +14,7 @@ public class Mapper {
     public static BrandDTO toBrandDTO(Brand brand){
         BrandDTO brandDTO = new BrandDTO();
         brandDTO.setName(brand.getName());
+        brandDTO.setId(brand.getId());
         return brandDTO;
     }
 

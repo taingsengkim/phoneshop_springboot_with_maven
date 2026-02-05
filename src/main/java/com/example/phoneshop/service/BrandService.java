@@ -6,5 +6,6 @@ import java.util.List;
 
 public interface BrandService {
     Brand create(Brand brand);
-
+    Brand getById(Integer id);
+    List<Brand> findAll();
 }
