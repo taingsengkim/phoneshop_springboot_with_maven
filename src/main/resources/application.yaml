@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: phoneshop
+  datasource:
+    url: jdbc:postgresql://localhost:5432/phoneshop_spring
+    username: phoneshop
+    password: 04182022
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
