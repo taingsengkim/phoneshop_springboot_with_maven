@@ -37,4 +37,11 @@ public class BrandController {
     public ResponseEntity<?> findAll(){
         return ResponseEntity.ok(brandService.findAll().stream().map(Mapper::toBrandDTO).toList());
     }
+
+    @PutMapping("{id}")
+    public ResponseEntity<?> update(@PathVariable("id") Integer brandId, @RequestBody BrandDTO brandDTO){
+        Brand brand = Mapper.toBrand(brandDTO);
+        Brand updatedBrand = brandService.update(brandId,brand);
+        return ResponseEntity.ok(Mapper.toBrandDTO(updatedBrand));
+    }
 }
